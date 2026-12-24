@@ -153,3 +153,406 @@
 шшс
 япты
 яптываймайттың баласы
+қотағы
+қотақты
+қотаққа
+қотақтан
+қотақтар
+қотақтың
+қотағың
+қотағым
+қотағын
+қотағыңды
+қотағымды
+қотағыңа
+қотағыма
+тасағы
+тасақты
+тасаққа
+тасақтан
+тасақтар
+тасақбас
+тасағың
+тасағым
+тасағын
+тасағыңды
+тасағымды
+көті
+көтті
+көтке
+көттен
+көтің
+көтім
+көтін
+көтіңді
+көтімді
+көтіңе
+көтбас
+көтауыз
+көтқұмар
+көтпай
+боғы
+боқты
+боққа
+боқтан
+боқтар
+боқбас
+боқмұрын
+боқжегіш
+боқтау
+боқтады
+боқтаймын
+боқта
+сігем
+сігесің
+сігеді
+сігейік
+сігейсің
+сіген
+сігілді
+сігіскі
+сікіскі
+сіккіш
+амыңды
+амың
+амы
+амын
+амына
+амынан
+амыңа
+қотақ бас
+көт бас
+боқ бас
+ит баласы
+иттің күшігі
+итқұс
+итмұрын
+итжемес
+итжегі
+итбас
+итқорлық
+шошқа баласы
+шошқаның баласы
+доңыз
+доңыз баласы
+доңызбаласы
+есек баласы
+есексің
+сиыр
+сиыр баласы
+қатынбас
+қыз теке
+қаңғыбас
+жезөкшелік
+оңбаған
+сұмырай
+сұмпайы
+арсыз
+бәле
+бәлеқор
+ақымақсың
+ақымаққа
+ақымақты
+топасың
+мисыз
+мисызсың
+мисыз бас
+бассыз
+бассызсың
+надан
+надансың
+надан бас
+надан неме
+қорқақ
+сүмелексің
+қортық
+жалақор
+құтырған
+құтырған ит
+құтырған шошқа
+құтырған есек
+құтырған қатын
+құтырған неме
+құтыр
+құтырғыр
+құтырып кет
+құрығыр
+құрып кет
+жоғалт
+жоғал
+жоғалт көзіңді
+наһұй
+нахұй
+нахуй
+анаңды
+шешеңді
+әкеңді
+атаңды
+балаңды
+қатыныңды
+қызыңды
+анаңа
+шешеңе
+әкеңе
+атаңа
+қотаққа сігейін
+көтіңді сігейін
+көтіңе боқ
+көтіңе кірсін
+көтіңе кетсін
+көтіңе тығылайын
+атаңды сігейін
+анаңа сігейін
+шешеңе сігейін
+әкеңе сігейін
+атаңа сігейін
+анаңның көтіне
+шешеңнің көтіне
+аузыңды жап
+қотағыңа сігейін
+тасағыңа сігейін
+сігілген қыз
+сігілген қатын
+сігілген ит
+қотағыңды жеме
+бля
+сучка
+пидор
+пидарас
+долбоеб
+уебок
+мудак
+мудақ
+гандон
+жалап
+жалау
+сорғыш
+сору
+сорып ал
+айырам
+тесік
+тесігің
+тесігіңе
+емшек
+сұрқия
+сұрқиясың
+арам
+арамза
+арам тамақ
+паразит
+дебил
+дегенерат
+идиот
+кретин
+даун
+псих
+маньяк
+педофил
+зоофил
+порно
+онанизм
+сифилис
+гонорея
+бордель
+шлюха
+проститутка
+хер
+херня
+жопа
+говно
+пизда
+хуй
+пиздец
+qotaq
+qotaghy
+qotaqty
+qotaqqa
+qotaqtan
+qotaqtar
+qotaqbas
+qotaghyng
+qotaghym
+qotaghyn
+qotaghyndy
+qotaghymdy
+qotaghynga
+tasaq
+tasaghy
+tasaqty
+tasaqqa
+tasaqbas
+tasaghyng
+tasaghymdy
+tasaghyndy
+kotti
+kotten
+kotteng
+koting
+kotin
+kotingdi
+kotinge
+kotbas
+boq
+boqty
+boqqa
+boqtan
+boqbas
+boqmuryn
+boqtap
+boqtaymyn
+boqta
+sigu
+sigem
+sigesin
+sigedi
+sigeiin
+sigeyik
+sigilgen
+sigildi
+sigis
+sikisu
+sikish
+amyng
+amyna
+amyngdy
+amyn sigeyin
+ananyn amyn
+sheshennin amyn
+atangnyn amyn
+qatyn
+qatynbas
+qyz teke
+qangybas
+qaratasaq
+sayqal
+saldaqy
+zhezekshe
+onbaghan
+sumyray
+sumpaiy
+arsyz
+baleqor
+aqymaq
+topas
+misyz
+bassyz
+nadan
+qorqaq
+sumelek
+qurtyq
+zhalaqor
+qutyrghan
+qutyr
+qutyrghyr
+quryghyr
+zhoghal
+zhoghalt
+nahui
+nahuy
+anangdy
+sheshengdi
+akengdi
+atangdy
+qatyngdy
+qyzyngdy
+qotaqqa sigeyin
+kotinge sigeyin
+kotingdi sigeyin
+kotinge qotaq
+kotinge boq
+kotinge kirsin
+anangdy sigeyin
+sheshengdi sigeyin
+akengdi sigeyin
+atangdy sigeyin
+kotingdi ayiram
+kotingdi zhyrtam
+auzynga boq
+auzynga qotaq
+auzyngdy zhap
+qotaghymdy zheme
+qotaghymdy sor
+tasaghymdy sor
+qotaq zhe
+boq zhe
+esek
+esek balasy
+shoshqa
+shoshqa balasy
+donyz
+siyr balasy
+jalap
+jalau
+sorghysh
+soryp al
+zhyrtam
+ayiram
+tesik
+tesiging
+tesigine
+emshek
+emshegingdi soryp al
+kot tesigi
+koting tesigi
+it balasy
+ittin balasy
+qutyrghan it
+qutyrghan shoshqa
+qutyrghan esek
+qutyrghan qatyn
+zhoghalt kozingdi
+quryp ket
+qotyryp ket
+ot qotyryn
+қот@қ
+қот@қб@с
+көтб@с
+б0қ
+б0қб@с
+с1гем
+қ0тақ
+к0т
+қ@тын
+сүк@
+бл@дь
+хyй
+п1зд@
+н@хуй
+qot4q
+qot4qb4s
+kotb4s
+b0q
+b0qb4s
+q4tyn
+n4huy
+q074q
+q07@q
+q0t4q
+q0t@q
+q0taq
+qo7aq
+qot@q
+7454q
+7@$@q
+7asaq
+t454q
+t4s4q
+t@$@q
+t@s@q
+ta$aq
+ta5aq
+$1gu
+$igu
+51gu
+5igu
+s!gu
+s1gu
+q47yn
+q@7yn
+q@tyn
+qa7yn
+$uk@
+$uka
+bly4d
+bly@d
+n@huy
