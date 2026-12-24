@@ -128,3 +128,661 @@ vitun
 vitusti
 vituttaa
 vitutus
+vittua
+vittuun
+vitulla
+vitulta
+vitulle
+vittuna
+vittujen
+vittuja
+vittuilee
+vittupää
+vittupaa
+vittupäät
+vittunaama
+vittunaamat
+vittukasa
+vittusaatana
+vittusaatan
+vittuako
+vittuilet
+hemmetin
+helvetin
+saatanan
+perkeleen
+saatana
+saatanoille
+saatanoida
+perkeleellinen
+perkeleet
+perkeleitä
+perkeleita
+jumalauta
+jumalautan
+helvetti
+helvettiin
+helvetistä
+helvetissa
+helvetissä
+helvetillinen
+helvetinmoinen
+paskan
+paskaa
+paskaan
+paskalla
+paskalta
+paskat
+paskantanut
+paskantaja
+paskantaminen
+paskapaa
+paskapäät
+paskanaama
+paskaläjä
+paskalaja
+paskanen
+paskamaha
+paskajulkku
+paskajonne
+pahapaska
+paskiaiset
+paskiaiselle
+paskiaisena
+paskapuhetta
+paskajuttu
+paskaduuni
+paskalaki
+paskasakki
+paskasakkia
+paskahousu
+paskahousut
+paskalortto
+paskalortot
+paskaläjiä
+paskamato
+paskamadot
+paskaratsu
+paskasika
+paskasiat
+paskantärke
+paskantarkka
+paskantapaus
+paskantauti
+paskantekijä
+paskanväärti
+paskapökäle
+paskapokale
+paskaruikka
+paskasotku
+paskasäkki
+paskatukko
+paskavarsi
+paskavelli
+paskaviiri
+paskavittu
+paskiaisille
+paskiaisina
+paskamaista
+kusin
+kusee
+kuseksiminen
+kusipaa
+kusipäät
+kusipaita
+kusipäisyys
+kusimutteri
+kusimutterit
+kusimulero
+kusinäkki
+kusinakki
+kusipäinen
+kusipaiset
+kusimaha
+kusilärvi
+kusilärvit
+kusihousu
+kusihousut
+kyrpa
+kyrvän
+kyrvan
+kyrpää
+kyrpaan
+kyrpä_
+kyrvät
+kyrvat
+kyrpanaama
+kyrpäpää
+kyrpapaa
+kyrpäotsa
+kyrpäotsat
+kyrpäjyrä
+kyrpäjyra
+kyrpäkalu
+kyrpäpotta
+kyrpäsilmä
+kyrpäleuka
+kyrpänokka
+mulku
+mulkkujen
+mulkkuja
+mulkkunaama
+mulkkunaamat
+mulkkupää
+mulkkupaa
+mulkerot
+mulqu
+mulkvistit
+mulkkutauti
+mulkkujengi
+mulkun
+huora
+huoran
+huoraa
+huorat
+huorille
+huorista
+huoramaa
+huoramainen
+huorapukki
+huorapukit
+huorapillu
+huoratuoli
+huoratalo
+huoratalot
+huorahuora
+huorahanhi
+huoranhenki
+huoranpenikka
+huoranpenikat
+huoranpentu
+huoranpennut
+huoranvittu
+huorintekijä
+huorintekija
+huorinta
+huoraaminen
+huoraava
+huorapää
+huorapaa
+horonpenikka
+horonpenikat
+horonpentu
+horonläpyskä
+nussi
+nussii
+nussinut
+nussijat
+nussittu
+nussiminen
+nussittava
+nussiiko
+panee
+panin
+panot
+paneminen
+panoa
+panettaisiin
+pillun
+pillua
+pilluhuuli
+pillunaama
+pillupää
+reika
+pillureikä
+pillureika
+vitunreikä
+pimpero
+pimppi
+römpsä
+rompsa
+lumppi
+lutkat
+lutkan
+lutkaa
+lutkuttaa
+lumppu
+lortto
+lortot
+läski
+laski
+pelle
+pellen
+pelleillä
+ääliö
+a alio
+aaliö
+idiootti
+idiootit
+idiootin
+idioottimainen
+dille
+dillet
+debili
+debilit
+deebu
+deebut
+retardi
+retardit
+retu
+retut
+vajakki
+vajakit
+vajaaälyinen
+vajaaalyinen
+tyhmä
+tyhma
+tyhmyri
+tolvana
+tolvanat
+pöllö
+pollo
+tunari
+tunarit
+tomppeli
+tomppelit
+torspo
+torspot
+torakko
+torakot
+röttelö
+rottelo
+röllykkä
+rollykka
+mätisäkki
+matisakki
+mätisäkit
+pökäle
+pokale
+pökäleet
+poka leet
+sonni
+sonnit
+sika
+siat
+porsas
+porsaat
+siko
+emakko
+äkäpää
+akapaa
+äkänaama
+akanaama
+käpy
+kapy
+käpy pää
+käpypää
+uusnatsi
+natsi
+natsit
+natsipaska
+rasisti
+neekerit
+mutakuonot
+ryssa
+ryssät
+ryssat
+hurri
+hurrit
+junkki
+junkit
+hintti
+hintit
+hinttimäinen
+hinttimainen
+homppeli
+homppelit
+homo
+homot
+homous
+lesbo
+lesbot
+lesbi
+transu
+transut
+moukka
+moukat
+juntti
+juntit
+junttimainen
+junttipää
+junttipaa
+junttura
+juntturat
+tolppanen
+pölhö
+polho
+peelo
+peelot
+tollo
+tollot
+uuno
+uunot
+klimppi
+klimpit
+kupu
+kuput
+kupsu
+kupsut
+kuppa
+kuppakyrpä
+spurgu
+spurgut
+nisti
+nistit
+pummi
+pummit
+alkkari
+juoppo
+juopot
+läskimaha
+läskipää
+läskinaama
+läskiperse
+perseen
+persettä
+persetta
+perseestä
+perseesta
+perseelle
+perseily
+perseillä
+perseilla
+persereika
+perslapi
+perslävet
+persvakoa
+persposki
+persposket
+perskärpänen
+perskarpänen
+perskari
+persreikä
+persreika
+pälli
+pallinaama
+pallipää
+palle
+pallot
+pallero
+pallerot
+kullin
+kullia
+kullit
+kullinaama
+kullipää
+kullero
+kullerot
+kullimainen
+kullikuva
+kullinlutkuttaja
+munat
+munapaa
+perseennuolijat
+nuole mua
+nuole mun munaa
+ime munaa
+ime kyrpää
+ime kyrpaa
+ime vittua
+haista kyrpä
+haista kyrpa
+haista home
+haista homeen
+haista kuolema
+haista pitkä vittu
+haista pitka vittu
+vedä vittu päähäsi
+veda vittu paahasi
+vedä käteen
+veda kaeteen
+vedä käteen paska
+suksi vittuun
+suksi kuuseen
+suksi helvettiin
+suksi kuuseen paska
+painu vittuun
+painu helvettiin
+painu hiiteen
+painu kuuseen
+painu sinne missä pippuri kasvaa
+kuole pois
+kuole
+toivottavasti kuolet
+tap itsesi
+tapa itsesäsi
+tapa itsesi
+hirtä itsesi
+hirta itsesi
+tukehdu paskaan
+vitun idiootti
+vitun paska
+vitun huora
+vitun läski
+vitun homo
+vitun hintti
+vitun mulkku
+vitun kusipää
+vitun pelle
+vitun sika
+vitun lehmä
+vitun apina
+vitun äpärä
+vitun äpäre
+vitun vatipää
+vitun kallu
+vitun urpo
+vitun tampio
+vitun tollo
+vitun juntti
+vitun mulkero
+vitun paskiainen
+saatanan idiootti
+saatanan paska
+saatanan huora
+saatanan läski
+saatanan homo
+saatanan mulkku
+saatanan kusipää
+saatanan pelle
+saatanan sika
+saatanan äpärä
+saatanan vatipää
+saatanan urpo
+saatanan tampio
+saatanan tunari
+paskan idiootti
+paskan huora
+paskan nisti
+paskan spurgu
+paskan mulkku
+paskan kusipää
+paskan äpärä
+paskan nössö
+nössö
+nosso
+nössöt
+nossot
+nahjus
+nahjukset
+luuseri
+luuserit
+surkimus
+surkimukset
+raukka
+raukat
+pelkuri
+pelkurit
+apara
+äpärät
+aparat
+äpäre
+apare
+äpäret
+aparet
+keskonen
+sikiö
+sikio
+sikiöt
+sikiot
+porno
+pornoa
+pornografia
+pornografinen
+naku
+nakuna
+alasti
+kulli kuvia
+naku kuvia
+v1ttu
+v!ttu
+v1tun
+v1ttu4
+v1ttu@
+v*ttu
+v**tu
+v.i.t.t.u
+v_i_t_t_u
+v i t t u
+p4sk4
+p@sk@
+p4ska
+p@ska
+p5ka
+p5k4
+p*ska
+p**ka
+p.a.s.k.a
+p_a_s_k_a
+h0ra
+hu0ra
+hu0r4
+h*ra
+h.u.o.r.a
+kyrp4
+kyrp@
+k*rpä
+k*rp@
+k.y.r.p.ä
+mu1kku
+m*lkku
+m.u.l.k.k.u
+kuspää
+kus1p44
+kusip4@
+kus1paa
+k*sip@@
+kus1p4@
+nuss1
+nuss14
+nuss1@
+n*ssi
+n.u.s.s.i.a
+s4@t4n4
+s4atan4
+s@atan@
+p3rk3l3
+p3rk3le
+jum4l4ut4
+h3lv3tt1
+h3lv3t1
+1d100tt1
+1d100t1
+1d10ott1
+r3t4rd1
+d3b1l1
+l4sk1
+n33k3r1
+f*ck
+sh1t
+b1tch
+a55hole
+fck
+fuk
+kys
+v177u
+vi77u
+v***u
+p45k4
+p@$k@
+pa$ka
+pa5ka
+p a s k a
+p***a
+hu0r@
+huor4
+huor@
+h u o r a
+h***a
+h*ora
+h_u_o_r_a
+m u l k k u
+m****u
+m_u_l_k_k_u
+nu$$1@
+nu$$i@
+nu$$ia
+nu5514
+nu55ia
+nuss!a
+nuss1a
+nussi4
+nussi@
+n u s s i a
+n****a
+n*ssia
+n_u_s_s_i_a
+$@@7@n@
+$@@t@n@
+$aatana
+54474n4
+544t4n4
+5aatana
+s44t4n4
+s@@t@n@
+saa7ana
+s a a t a n a
+s*****a
+s*atana
+s.a.a.t.a.n.a
+s_a_a_t_a_n_a
+p e r k e l e
+p*****e
+p*rkele
+p.e.r.k.e.l.e
+p_e_r_k_e_l_e
+h3lv3771
+h3lv3tti
+helve77i
+helvett!
+helvett1
+h e l v e t t i
+h******i
+h*lvetti
+h.e.l.v.e.t.t.i
+h_e_l_v_e_t_t_i
+!d!oott!
+1d100771
+1d1oott1
+idi00tti
+idioo77i
+i d i o o t t i
+i******i
+i*iootti
+i.d.i.o.o.t.t.i
+i_d_i_o_o_t_t_i
+p45k141n3n
+p4ski4inen
+p@$k1@1n3n
+p@$ki@inen
+p@ski@inen
+pa$kiainen
+pa5kiainen
+pask!a!nen
+pask1a1nen
+paskiain3n
+p a s k i a i n e n
+p********n
+p*skiainen
+p.a.s.k.i.a.i.n.e.n
+p_a_s_k_i_a_i_n_e_n
